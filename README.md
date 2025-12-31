@@ -1,0 +1,8 @@
+# ![Pluralsight logo] (https://dragodzieran.com) Sample repo on GitHub
+## GitHub Foundation: Git and GitHub
+In this course, you will learn how to use GitHub successfully.
+
+### The basics
+- Understand the use of GitHub
+- Create repositories
+- Work with Git and GitHub locally
